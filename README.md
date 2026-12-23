@@ -6,7 +6,7 @@ A small server rack for a home network. It holds a 4-bay NAS, a router, a switch
 
 **[See it in 3D and build it step by step](https://sirsnipesalot.github.io/homelab-hutch/guide/)** | **[Will your gear fit?](https://sirsnipesalot.github.io/homelab-hutch/#fit)** | [Building guide as a PDF, 46 pages](docs/Homelab-Hutch-building-guide.pdf)
 
-> This picture and all the others are renders of the CAD files. Nobody has built one yet. If you do, please show me.
+> This picture and all the others are renders of the CAD files. If you build one, please show me.
 
 ## Why
 
