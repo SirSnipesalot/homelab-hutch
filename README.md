@@ -60,7 +60,7 @@ The [fit tool](https://sirsnipesalot.github.io/homelab-hutch/#fit) knows more th
 
 | Folder | What is in it |
 |---|---|
-| [`print`](print) | Three project files for Bambu Studio and OrcaSlicer, with everything laid out and set up. PETG, 0.2 mm layers, no supports. I checked them in OrcaSlicer |
+| [`print`](print) | Three project files for Bambu Studio and OrcaSlicer, with everything laid out and set up. PETG, 0.2 mm layers. Only the lock blocks need a small support, and that is set too. I checked them in Bambu Studio and OrcaSlicer |
 | [`print/single-beds`](print/single-beds) | The same prints, one file each |
 | [`print/for-250x210-beds`](print/for-250x210-beds) | For a bed of 250 × 210 mm, for example a Prusa MK4. These take the place of the files with the same number |
 | [`stl`](stl) | Every part on its own, the way it lies on the bed, and covers for common NAS boxes |
