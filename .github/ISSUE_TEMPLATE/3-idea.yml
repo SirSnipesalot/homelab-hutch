@@ -1,0 +1,19 @@
+name: An idea or a new part
+description: Something you miss, or something you drew
+title: "Idea: "
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What is it for?
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Would you draw it yourself?
+      options:
+        - I already have
+        - I'd like to try
+        - No, somebody else please

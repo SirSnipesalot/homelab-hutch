@@ -1,0 +1,19 @@
+name: Something is wrong
+description: A part that doesn't fit, a wrong number, a step that nobody can follow
+title: "Wrong: "
+labels: ["fix"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Which file, part or step?
+      placeholder: Bed 21, or step 10 in the guide
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you expect, and what did you get?
+      description: Measurements help the most. A photo with a ruler in it is even better.
+    validations:
+      required: true

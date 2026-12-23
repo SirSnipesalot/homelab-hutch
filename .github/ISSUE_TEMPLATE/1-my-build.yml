@@ -1,0 +1,25 @@
+name: My build
+description: You built one, or you are in the middle of it. Show it and say how it went
+title: "Build: "
+labels: ["build"]
+body:
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos
+      description: Drag them in here.
+    validations:
+      required: true
+  - type: input
+    id: gear
+    attributes:
+      label: What is in it?
+      placeholder: NAS, router, switch, modem, battery backup
+  - type: input
+    id: printer
+    attributes:
+      label: Printer, filament and settings
+  - type: textarea
+    id: notes
+    attributes:
+      label: What didn't fit, and what would you do differently?
