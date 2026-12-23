@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Homelab Hutch, 3D building guide</title>
+<meta name="description" content="Every cut, hole, screw and print of the Homelab Hutch cabinet, step by step in 3D.">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../"><svg viewBox="0 0 32 26" aria-hidden="true"><rect x="1" y="1" width="30" height="24" rx="2.5"/><rect class="w" x="4" y="4" width="24" height="13"/><path class="w" d="M4 20.5h7.3M12.4 20.5h7.3M20.7 20.5H28"/></svg><span>Homelab Hutch</span></a>
+  <nav id="nav" aria-label="Pages"></nav>
+</header>
+<main id="main">
+  <section class="page split" id="p-model" hidden>
+    <div class="stage" data-host="model">
+      <div class="views" id="m-views"></div>
+      <div class="zoom"><button data-z="in" aria-label="Zoom in">+</button><button data-z="out" aria-label="Zoom out">−</button><button data-z="fit" aria-label="Show everything">Fit</button></div>
+    </div>
+    <aside class="side" id="m-side"></aside>
+  </section>
+  <section class="page read" id="p-fit" hidden></section>
+  <section class="page steps" id="p-build" hidden>
+    <aside class="list" id="b-list"></aside>
+    <div class="mid">
+      <div class="stage" data-host="build">
+        <div class="views" id="b-views"></div>
+        <div class="sheet" id="b-sheet" hidden></div>
+        <div class="zoom"><button data-z="in" aria-label="Zoom in">+</button><button data-z="out" aria-label="Zoom out">−</button><button data-z="fit" aria-label="Show everything">Fit</button></div>
+        <div class="said" id="b-said"></div>
+      </div>
+      <div class="bar">
+        <div class="track"><input type="range" id="b-track" min="0" max="1000" value="0" aria-label="How far this step is"></div>
+        <div class="keys"><button id="b-all" class="only-small">All steps</button><button id="b-back">Back</button><button id="b-play" class="main">Play</button><button id="b-next">Next</button></div>
+      </div>
+    </div>
+    <aside class="side" id="b-side"></aside>
+  </section>
+  <section class="page read wide" id="p-cut" hidden></section>
+  <section class="page read" id="p-shop" hidden></section>
+  <section class="page read wide" id="p-screws" hidden></section>
+  <section class="page print" id="p-print" hidden>
+    <aside class="list" id="r-list"></aside>
+    <div class="mid"><div class="stage" data-host="print"><div class="views" id="r-views"></div><div class="sheet" id="r-sheet" hidden></div><div class="said" id="r-said"></div><div class="zoom"><button data-z="in" aria-label="Zoom in">+</button><button data-z="out" aria-label="Zoom out">−</button><button data-z="fit" aria-label="Show everything">Fit</button></div></div></div>
+    <aside class="side" id="r-side"></aside>
+  </section>
+  <section class="page read" id="p-care" hidden></section>
+</main>
+<div class="big" id="big" hidden><div class="bigbar"><b></b><button data-b="out" aria-label="Smaller">−</button><button data-b="in" aria-label="Larger">+</button><button data-b="shut">Close</button></div><div class="bigin"></div></div>
+<div class="wait" id="wait">Loading…</div>
+<noscript><p style="padding:24px">This page needs JavaScript. Without it, use the PDF of the guide.</p></noscript>
+<script src="js/cabinet.js"></script>
+<script src="../js/cover.js"></script>
+<script src="../js/fit.js"></script>
+<script src="js/view.js"></script>
+<script src="js/guide.js"></script>
+</body>
+</html>

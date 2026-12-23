@@ -1,0 +1,67 @@
+/* What the front page and the 3D guide share: type, colours, the bar at the top, buttons, the fit tool. */
+@font-face { font-family: "IBM Plex Sans"; src: url("../fonts/IBMPlexSans.woff2") format("woff2"); font-weight: 100 700; font-style: normal; font-display: swap; }
+:root { --ink: #17181a; --mute: #5b5f65; --line: #d9dbdc; --soft: #f1f2f2; --paper: #e9e8e5; --yel: #e5b611; --yel2: #fff6d3; --led: #27b36a; --bad: #b3261e; --font: "IBM Plex Sans", system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: var(--font); font-size: 18px; line-height: 1.55; color: var(--ink); background: #fff; }
+button, input, select { font: inherit; color: inherit; }
+img, video { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration-color: var(--yel); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+a:hover { text-decoration-color: var(--ink); }
+:focus-visible { outline: 3px solid var(--yel); outline-offset: 3px; }
+.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+.btn { display: inline-block; background: #fff; border: 1px solid #aeb1b4; border-radius: 6px; padding: 11px 18px; font-size: 16.5px; line-height: 1.25; font-weight: 500; text-decoration: none; cursor: pointer; }
+.btn:hover { border-color: var(--ink); background: var(--soft); }
+.btn.main { background: var(--ink); border-color: var(--ink); color: #fff; }
+.btn.main:hover { background: #33363a; }
+
+.top { position: sticky; top: 0; z-index: 20; display: flex; align-items: stretch; justify-content: space-between; gap: 28px; min-height: 60px; padding: 0 clamp(18px, 4vw, 56px); background: #fff; border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 11px; font-weight: 600; font-size: 18px; letter-spacing: -.01em; text-decoration: none; white-space: nowrap; }
+.brand svg { width: 30px; height: 25px; fill: var(--ink); }
+.brand .w { fill: #fff; stroke: none; }
+.brand path.w { fill: none; stroke: #fff; stroke-width: 1.6; }
+/* every entry has a small light above it, like the ports of a switch. Green = you are here */
+.top nav { display: flex; overflow-x: auto; scrollbar-width: none; margin-right: -14px; }
+.top nav::-webkit-scrollbar { display: none; }
+.top nav a, .top nav button { position: relative; display: flex; align-items: center; padding: 15px 14px 8px; border: 0; border-radius: 0; background: none; font-size: 16px; line-height: 1.3; white-space: nowrap; text-decoration: none; color: var(--mute); cursor: pointer; }
+.top nav a:hover, .top nav button:hover { color: var(--ink); }
+.top nav i { position: absolute; left: 14px; top: 11px; width: 13px; height: 4px; border-radius: 1px; background: #cfd2d4; }
+.top nav [aria-current] { color: var(--ink); }
+.top nav [aria-current] i { background: var(--led); box-shadow: 0 0 5px rgba(39, 179, 106, .75); }
+.top nav a:focus-visible, .top nav button:focus-visible { outline-offset: -4px; }
+
+/* ---- will it fit */
+.fit { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(300px, 1fr); gap: 34px clamp(28px, 4vw, 64px); align-items: start; }
+.fit-draw { background: var(--soft); border-radius: 6px; padding: clamp(10px, 2vw, 26px); }
+.fit-draw svg { display: block; width: 100%; height: auto; font-family: var(--font); }
+.f-out { fill: #2a2c30; } .f-in { fill: #fff; } .f-grip { fill: none; stroke: #2a2c30; stroke-width: 11; stroke-linejoin: round; } .f-foot { fill: #17181a; }
+.f-wood { fill: #dcc08f; } .f-bar { fill: #3c3f44; } .f-rail { fill: #c4c7ca; } .f-plate { fill: #34373c; stroke: #17181a; stroke-width: 1; } .f-note { fill: #d9dbdc; font-size: 15px; text-anchor: middle; }
+.f-zone { fill: var(--yel2); stroke: var(--yel); stroke-width: 2; } .f-mount { fill: #55595f; } .f-jack { fill: #17181a; }
+.f-dev { fill: #fff; stroke: #17181a; stroke-width: 2.4; } .f-dev.bad { fill: #fbe3e1; stroke: var(--bad); }
+.f-name { font-size: 17px; font-weight: 600; text-anchor: middle; fill: var(--ink); } .f-name.small { font-size: 13px; }
+.fit-rows { display: grid; grid-column: 2; grid-row: 1 / span 2; }
+.fit-row { display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 4px 16px; align-items: center; padding: 15px 0; border-top: 1px solid var(--line); }
+.fit-row:last-child { border-bottom: 1px solid var(--line); }
+.fit-row > label { font-weight: 600; font-size: 17px; }
+.fit-row select { width: 100%; min-width: 0; padding: 9px 11px; border: 1px solid #aeb1b4; border-radius: 6px; background: #fff; font-size: 16px; }
+.fit-row > :nth-child(n + 3) { grid-column: 2; }
+.fit-own { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; font-size: 14px; color: var(--mute); }
+.fit-own label { display: grid; gap: 2px; }
+.fit-own input { width: 86px; padding: 7px 9px; border: 1px solid #aeb1b4; border-radius: 6px; font-size: 16px; color: var(--ink); background: #fff; }
+.fit-own span { padding-bottom: 9px; }
+.fit p { margin: 0; }
+.fit-say { font-size: 16px; font-weight: 500; }
+.fit-say::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--led); margin-right: 8px; }
+.fit-say:empty, .fit-info:empty { display: none; }
+.fit-say.bad::before { background: var(--bad); }
+.fit-say.part::before { background: var(--yel); }
+.fit-info { font-size: 14.5px; line-height: 1.45; color: var(--mute); }
+.fit-cover { grid-column: 1; display: grid; gap: 12px; justify-items: start; }
+.fit-cover h3 { margin: 0; font-size: 19px; font-weight: 600; }
+.fit-cover > p { font-size: 16px; }
+.fit-cover > p.fit-info { font-size: 14.5px; }
+@media (max-width: 900px) { .fit { grid-template-columns: minmax(0, 1fr); } .fit-rows { grid-column: 1; grid-row: auto; } }
+@media (max-width: 480px) { .fit-row { grid-template-columns: minmax(0, 1fr); } .fit-row > :nth-child(n + 2) { grid-column: 1; } }
+@media (max-width: 760px) { body { font-size: 17px; } .top { flex-direction: column; gap: 0; padding: 9px 0 0; } .brand { padding: 0 18px; font-size: 17px; } .top nav { margin: 0; padding: 0 4px; } .top nav a, .top nav button { font-size: 15px; padding: 13px 12px 9px; } .top nav i { top: 8px; left: 12px; } }
