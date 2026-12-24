@@ -24,12 +24,12 @@ So this rack is made around the gear. The router, the switch and a patch panel s
 | Weight | About 12 kg empty, about 30 kg with everything in it |
 | Place | A desk, four wheels or a wall |
 | Frame | Black 20 × 20 mm aluminium bars and two plywood boards. They carry the gear and stand on four printed feet, or on four printed plates with wheels |
-| Printing | 27 prints, 2.5 kg of PETG, about 73 hours on a Bambu Lab P1S. With the rack mounts in the pictures 32 prints, 2.7 kg and 80 hours |
+| Printing | 27 prints, 2.4 kg of PETG, about 71 hours on a Bambu Lab P1S. With the rack mounts in the pictures 32 prints, 2.6 kg and 79 hours |
 | Print bed | 256 × 256 mm. For 250 × 210 mm there are extra files. 220 × 220 mm is too small for the door |
 | Cost | About $340 in the USA before tax, about €340 in Europe with tax. Filament is in it, shipping and your gear aren't |
 | Doors | One clear, one metal mesh. They hang on the same hinges and swap without tools |
 
-![The build from the first bar to the closed door](docs/video/build.gif)
+![The build from the first bar to the closed door, and one full turn of the finished cabinet](docs/video/build.gif)
 
 ## Will your gear fit?
 
@@ -51,16 +51,16 @@ The [fit tool](https://sirsnipesalot.github.io/homelab-hutch/#fit) knows more th
 
 ## Build it
 
-1. Look through the [3D guide](https://sirsnipesalot.github.io/homelab-hutch/guide/). It has 49 steps, and you can turn, play and tick off each one. It also works offline: unpack [`guide/homelab-hutch-3d-guide-offline.zip`](guide) and open the file in a browser.
+1. Look through the [3D guide](https://sirsnipesalot.github.io/homelab-hutch/guide/). It has 48 steps, and you can turn, play and tick off each one. It also works offline: unpack [`guide/homelab-hutch-3d-guide-offline.zip`](guide) and open the file in a browser.
 2. Order the parts from the [parts list](PARTS.md).
 3. Build the bare frame. It needs no printed part.
-4. Print files 22 and 01 and try them on the frame. The first one holds a cover plate and the small blocks that lock it, the second one is a side panel. If they fit, print the rest.
+4. Print files 22 and 01 and try them on the frame. The first one holds a cover plate that clicks into the frame, the second one is a side panel. If they fit, print the rest.
 
 ## Files
 
 | Folder | What is in it |
 |---|---|
-| [`print`](print) | Three project files for Bambu Studio and OrcaSlicer, with everything laid out and set up. PETG, 0.2 mm layers. Only the lock blocks need a small support, and that is set too. I checked them in Bambu Studio and OrcaSlicer |
+| [`print`](print) | Three project files for Bambu Studio and OrcaSlicer, with everything laid out and set up. PETG, 0.2 mm layers, no supports. I checked them in Bambu Studio and OrcaSlicer |
 | [`print/single-beds`](print/single-beds) | The same prints, one file each |
 | [`print/for-250x210-beds`](print/for-250x210-beds) | For a bed of 250 × 210 mm, for example a Prusa MK4. These take the place of the files with the same number |
 | [`stl`](stl) | Every part on its own, the way it lies on the bed, and covers for common NAS boxes |
