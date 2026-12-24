@@ -220,6 +220,7 @@ tr.sum td { font-weight: 700; border-bottom: 2px solid var(--ink); }
 .tips { padding-left: 20px; margin: 0 0 18px; }
 .tips li { margin: 0 0 9px; }
 .read > .fitpage { max-width: 1180px; }
+.carry { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; }
 .fitpage > .mute { margin-bottom: 26px; }
 .fitpage .fit + .mute { margin-top: 26px; }
 .fitpage .tall { max-width: 760px; margin-top: 44px; border-top: 1px solid #d5d7d8; padding-top: 30px; }

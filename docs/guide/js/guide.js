@@ -112,7 +112,7 @@ const unpack = (z) => { const o = []; let p = 2, b = 0, n = 0; const bits = (k) 
   const needList = (L) => el('table', { class: 'need' }, L.map(([k, n, z, s]) => el('tr', {}, el('td', {}, s ? thumb(s) : null), el('td', {}, n, z ? el('div', { class: 'mute small', text: z }) : null), el('td', { class: 'num', text: k }))));
   const gatherTable = (s) => el('div', { class: 'gath draw' }, el('table', {}, el('tr', {}, ['', 'Part', 'One door', 'Both doors'].map((h, k) => el('th', { class: k > 1 ? 'num' : '', text: h }))), s.gather.map(([n, a, b, sh]) => el('tr', {}, el('td', {}, sh ? thumb(sh) : null), el('td', { text: n }), [a, b].map((v) => el('td', { class: 'num', text: v || '' }))))));
   const go = (i, auto) => {
-    i = clamp(i, 0, S.length - 1); const s = S[i]; B.i = i; B.p = 0; B.frame = 0; B.roam = false; B.playing = !!s.moves && !still; B.run = !!auto; B.wait = 6; if (s.moves && still) B.p = s.moves.length; mem.at = s.n; keep();
+    i = clamp(i, 0, S.length - 1); const s = S[i]; B.i = i; B.p = 0; B.frame = 0; B.roam = false; B.playing = !!s.moves && !still; B.run = !!auto; B.wait = 6; if (s.moves && still) B.p = s.moves.length; if (!auto) { mem.at = s.n; keep(); }
     const dr = drawingOf(s), side = $('#b-side'), txt = s.text ?? [];
     side.replaceChildren(el('div', { class: 'step' }, el('p', { class: 'of', text: s.no ? `${s.group} · step ${s.no}` : `${s.group} · ${s.k} of ${s.kn}` }), el('h1', { text: s.title }),
       el('label', { class: 'tick' }, tick('step', s.n, `${s.title}: done`, () => listTicks()), 'Done'),
@@ -186,11 +186,13 @@ const unpack = (z) => { const o = []; let p = 2, b = 0, n = 0; const bits = (k) 
 
   // ---------------------------------------------------------------- moving between the pages
   const PAGES = ['model', 'build', 'fit', 'cut', 'shop', 'screws', 'print', 'care']; let cur = null; const camOf = {};
+  // the guide starts at step 1. Who was further on the last time gets there with one click
+  const carryOn = (n) => { const s = S[n - 1]; if (s) $('#b-side').prepend(el('p', { class: 'check carry' }, `Last time you were at “${s.title}”.`, el('button', { text: 'Carry on there', onclick: () => go(n - 1) }))); };
   const open = (k, n) => {
     if (cur && V) camOf[cur] = { ...V.cam }; const was = cur; cur = k; for (const q of PAGES) $(`#p-${q}`).hidden = q !== k; $$('.top nav button').forEach((b) => b.toggleAttribute('aria-current', b.value === k)); scrollTo(0, 0); canvas.style.visibility = '';
     if (k === 'model' || k === 'build' || k === 'print') { host(k); V && (V.frame = k === 'build' ? advance : null); } else here = null;
     if (k === 'model') { const c = camOf.model; if (V) { V.items = modelItems(); if (c) V.go(c, 0); else V.go(V.fit(modelBoxes(), { yaw: -26, pitch: 20, q: [0, 0, 0, 1], fill: 0.88 }), 0); } refresh(); }
-    if (k === 'build') { before.fresh = false; if (V && was !== 'build') V.go({ q: [0, 0, 0, 1] }, 0); go(n ? n - 1 : (mem.at ?? 1) - 1); } if (k === 'print') { V?.go({ q: [0, 0, 0, 1] }, 0); file(R.i); } if (later[k]) { later[k](); delete later[k]; } if (k !== 'build') history.replaceState(null, '', `#${k}`);
+    if (k === 'build') { before.fresh = false; if (V && was !== 'build') V.go({ q: [0, 0, 0, 1] }, 0); const left = mem.at ?? 1, fresh = !B.seen && !(n > 1); go(n ? n - 1 : B.seen ? B.i : 0); if (fresh) { mem.at = left; keep(); if (left > 1) carryOn(left); } B.seen = true; } if (k === 'print') { V?.go({ q: [0, 0, 0, 1] }, 0); file(R.i); } if (later[k]) { later[k](); delete later[k]; } if (k !== 'build') history.replaceState(null, '', `#${k}`);
   };
   const route = () => { const h = location.hash.slice(1), m = /^build-(\d+)$/.exec(h); if (m) open('build', +m[1]); else open(PAGES.includes(h) ? h : 'model'); };
   for (const b of $$('.top nav button')) b.onclick = () => open(b.value);
