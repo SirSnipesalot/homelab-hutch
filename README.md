@@ -7,7 +7,7 @@ A small server rack for a home network. It holds a 4-bay NAS, a router, a switch
 <a href="https://sirsnipesalot.github.io/homelab-hutch/guide/#model"><img src="docs/img/card-preview.png" width="49%" alt="3D preview: turn the cabinet, open its door and take it apart"></a>
 <a href="https://sirsnipesalot.github.io/homelab-hutch/guide/#build"><img src="docs/img/card-guide.png" width="49%" alt="3D guide: build it in 48 steps, from the first cut to the closed door"></a>
 
-**[3D preview](https://sirsnipesalot.github.io/homelab-hutch/guide/#model)** | **[3D guide](https://sirsnipesalot.github.io/homelab-hutch/guide/#build)** | **[Will your gear fit?](https://sirsnipesalot.github.io/homelab-hutch/#fit)** | [Building guide as a PDF, 46 pages](docs/Homelab-Hutch-building-guide.pdf)
+**[3D preview](https://sirsnipesalot.github.io/homelab-hutch/guide/#model)** | **[3D guide](https://sirsnipesalot.github.io/homelab-hutch/guide/#build)** | **[Will your gear fit?](https://sirsnipesalot.github.io/homelab-hutch/#fit)** | [Building guide as a PDF, 46 pages](docs/Homelab-Hutch-building-guide.pdf) | [On Printables](https://www.printables.com/model/1974795)
 
 > This picture and all the others are renders of the CAD files. If you build one, please show me.
 
@@ -61,6 +61,8 @@ The [fit tool](https://sirsnipesalot.github.io/homelab-hutch/#fit) knows more th
 
 ## Files
 
+The same files are on [Printables](https://www.printables.com/model/1974795), sorted into numbered folders with print notes.
+
 | Folder | What is in it |
 |---|---|
 | [`print`](print) | Three project files for Bambu Studio and OrcaSlicer, with everything laid out and set up. PETG, 0.2 mm layers, no supports. I checked them in Bambu Studio and OrcaSlicer |
@@ -90,7 +92,7 @@ Photos of a finished cabinet, corrections and new parts are all welcome. These w
 - A top panel that carries a fan.
 - The router mount, switch mount, patch panel and NAS cover with slots for M6 screws, for rails sold in Europe.
 
-[CONTRIBUTING.md](CONTRIBUTING.md) says how.
+[CONTRIBUTING.md](CONTRIBUTING.md) says how. Show your build in the [discussions](https://github.com/SirSnipesalot/homelab-hutch/discussions), or post it on [Printables](https://www.printables.com/model/1974795).
 
 ## Before you use it
 
