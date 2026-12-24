@@ -23,7 +23,7 @@ So this rack is made around the gear. The router, the switch and a patch panel s
 
 ![The cabinet from the front with a name on every device](docs/pictures/what-goes-where.jpg)
 
-![The door opens, and the three cover plates come off one after the other](docs/pictures/where-the-cords-go.gif)
+<img src="docs/pictures/where-the-cords-go.gif" width="100%" alt="The door opens, and the three cover plates come off one after the other">
 
 ## At a glance
 
@@ -54,7 +54,7 @@ The [fit tool](https://sirsnipesalot.github.io/homelab-hutch/#fit) knows more th
 
 ## Build it
 
-![The build from the first bar to the closed door, and one full turn of the finished cabinet](docs/video/build.gif)
+<img src="docs/video/build.gif" width="100%" alt="The build from the first bar to the closed door, and one full turn of the finished cabinet">
 
 1. Look through the [3D guide](https://sirsnipesalot.github.io/homelab-hutch/guide/#build). It has 48 steps, and you can turn, play and tick off each one. It also works offline: unpack [`guide/homelab-hutch-3d-guide-offline.zip`](guide) and open the file in a browser.
 2. Order the parts from the [parts list](PARTS.md).
