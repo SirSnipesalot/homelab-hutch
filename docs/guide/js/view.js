@@ -43,7 +43,7 @@ const View = (() => {
   const mul = (a, b) => { const o = new Float32Array(16); for (let c = 0; c < 4; c++) for (let r = 0; r < 4; r++) o[c * 4 + r] = a[r] * b[c * 4] + a[4 + r] * b[c * 4 + 1] + a[8 + r] * b[c * 4 + 2] + a[12 + r] * b[c * 4 + 3]; return o; };
   const q3 = ([x, y, z, w]) => [1 - 2 * (y * y + z * z), 2 * (x * y + z * w), 2 * (x * z - y * w), 2 * (x * y - z * w), 1 - 2 * (x * x + z * z), 2 * (y * z + x * w), 2 * (x * z + y * w), 2 * (y * z - x * w), 1 - 2 * (x * x + y * y)];      // columns
   const slerp = (a, b, t) => { let d = a[0] * b[0] + a[1] * b[1] + a[2] * b[2] + a[3] * b[3], s = 1; if (d < 0) { d = -d; s = -1; } let k0 = 1 - t, k1 = t; if (d < 0.9995) { const th = Math.acos(d), sn = Math.sin(th); k0 = Math.sin((1 - t) * th) / sn; k1 = Math.sin(t * th) / sn; } const q = a.map((v, i) => k0 * v + k1 * s * b[i]), l = Math.hypot(...q); return q.map((v) => v / l); };
-  const INK = hex('#101113'), TINT = hex('#e9b20c'), TOP = hex('#fafafa'), LOW = hex('#e4e4e1'), FADE = hex('#f0f0ee'), FOV = 24;
+  const INK = hex('#101113'), TINT = hex('#d2571c'), TOP = hex('#e7e6e2'), LOW = hex('#e7e6e2'), FADE = hex('#e7e6e2'), FOV = 24;
 
   return function make(canvas, shapes, bytes) {
     const gl = canvas.getContext('webgl2', { antialias: true, alpha: false, powerPreference: 'high-performance' });

@@ -18,159 +18,144 @@
 </head>
 <body>
 <header class="top" id="top">
-  <a class="brand" href="#top"><svg viewBox="0 0 32 26" aria-hidden="true"><rect x="1" y="1" width="30" height="24" rx="2.5"/><rect class="w" x="4" y="4" width="24" height="13"/><path class="w" d="M4 20.5h7.3M12.4 20.5h7.3M20.7 20.5H28"/></svg><span>Homelab Hutch</span></a>
-  <nav class="doors" aria-label="In 3D">
-    <a href="guide/#model"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.4l8.4 4.8v9.6L12 21.6l-8.4-4.8V7.2zM3.6 7.2L12 12l8.4-4.8M12 12v9.6"/></svg>3D preview</a>
-    <a href="guide/#build"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 5.5H21M11.5 12H21M11.5 18.5H21M3 5.6l2 2 3.4-4M3 12.1l2 2 3.4-4M3 18.6l2 2 3.4-4"/></svg>3D guide</a>
-  </nav>
+  <a class="brand" href="#top">Homelab Hutch</a>
   <nav class="tabs" aria-label="On this page">
-    <a href="#inside"><i></i>The cabinet</a>
-    <a href="#fit"><i></i>Will it fit?</a>
-    <a href="#build"><i></i>What it takes</a>
-    <a href="#files"><i></i>Files</a>
+    <a href="#inside">The cabinet</a>
+    <a href="#fit">Will it fit?</a>
+    <a href="#build">What it takes</a>
+    <a href="#files">Files</a>
+  </nav>
+  <nav class="doors" aria-label="In 3D">
+    <a href="guide/#model">3D preview</a>
+    <a href="guide/#build">3D guide</a>
   </nav>
 </header>
 
 <main>
-<section class="hero">
-  <div class="wrap">
-    <h1>Homelab Hutch</h1>
-    <p class="lead">A small server rack for a home network. It holds a 4-bay NAS, a router, a switch, the modem and a battery backup (UPS). The power bricks and their cords go into a closed bay at the bottom.</p>
-    <div class="ways">
-      <a href="guide/#model"><b>3D preview</b><span>Turn the cabinet, open its door and take it apart.</span><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#17181a"/><path d="M14 24h19M25 15.5l8.5 8.5-8.5 8.5" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg><img src="img/way-preview.webp" width="960" height="699" alt=""></a>
-      <a href="guide/#build"><b>3D guide</b><span>Build it in 48 steps, from the first cut to the closed door.</span><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#17181a"/><path d="M14 24h19M25 15.5l8.5 8.5-8.5 8.5" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg><img src="img/way-guide.webp" width="960" height="813" alt=""></a>
-    </div>
-    <p class="acts"><a class="btn" href="#files">Get the files</a><a class="btn" href="Homelab-Hutch-building-guide.pdf">Guide as a PDF, 46 pages</a><a class="btn" href="https://www.printables.com/model/1974795">See it on Printables</a></p>
+<section class="hero full">
+  <picture><source media="(max-width: 640px)" srcset="img/hero-tall.jpg" width="1200" height="1600"><img src="img/hero.jpg" srcset="img/hero-m.jpg 1440w, img/hero.jpg 2880w" sizes="100vw" width="2880" height="1651" alt="The black cabinet on black marble in front of a dark wood wall, with the lights of a router, a switch, a NAS and a battery backup behind its clear door"></picture>
+  <h1>A home network <span>that looks finished</span></h1>
+</section>
+
+<section class="intro">
+  <div>
+    <p class="lead">A small cabinet for a NAS, a router, a switch, the modem and a battery backup. It hides the power bricks and all their cord. Build it from aluminium bars, two boards and 27 prints.</p>
+    <p class="fine">This picture and all the others are renders of the CAD files. If you build one, please show me.</p>
   </div>
-  <figure class="full"><img src="img/hero.jpg" srcset="img/hero-m.jpg 1400w, img/hero.jpg 2800w" sizes="100vw" width="2800" height="1500" alt="The black cabinet on a walnut table, with the lights of a router, a switch, a NAS and a battery backup behind its clear door">
-    <figcaption class="wrap">This picture and all the others are renders of the CAD files. If you build one, please show me.</figcaption></figure>
-  <dl class="facts wrap">
-    <div><dt>Size</dt><dd>55 × 43 × 43 cm<br><small>22 × 17 × 17 in, 46 cm tall with its handles</small></dd></div>
-    <div><dt>Place</dt><dd>Desk, wheels or wall<br><small>The same cabinet, with other feet or none</small></dd></div>
-    <div><dt>Printing</dt><dd>27 prints, 71 hours<br><small>2.4 kg of PETG, on a bed of 256 × 256 or 250 × 210 mm. The rack mounts add 5 prints and 7 hours</small></dd></div>
-    <div><dt>Cost</dt><dd>About $340 or €340<br><small>With filament, without your gear, before shipping and US sales tax</small></dd></div>
-    <div><dt>Licence</dt><dd>Free to build and change<br><small>Not for making money, CC BY-NC-SA 4.0</small></dd></div>
+  <dl class="rows">
+    <div><dt>Size</dt><dd>55 × 43 × 43 cm, 46 cm tall with the handles</dd></div>
+    <div><dt>Weight</dt><dd>12 kg empty, about 30 kg with everything in it</dd></div>
+    <div><dt>Printing</dt><dd>27 prints, 2.4 kg of PETG, about 71 hours</dd></div>
+    <div><dt>Cost</dt><dd>About $340 or €340, without your gear, shipping and US sales tax</dd></div>
+    <div><dt>Licence</dt><dd>Free to build and change, not for making money</dd></div>
   </dl>
 </section>
 
-<section class="wrap pair" id="why">
-  <div class="words">
-    <h2>Five boxes don’t fill a rack</h2>
-    <p>I wanted my network gear to look like a proper server rack. But a full-size rack only looks good when it’s full, and for that you need about $25,000 worth of equipment. I have a NAS, a router, a switch, a modem and a battery backup. In a big rack they look lost, with empty space and loose cords all around them.</p>
-    <p>So this rack is made around the gear. The router, the switch and a patch panel sit on real 10-inch rack rails. The NAS stands right below them, and the modem and the battery backup share the other half.</p>
-  </div>
-  <figure><img loading="lazy" src="img/compare.jpg" width="1800" height="1350" alt="A tall 24-unit rack with five devices and a lot of empty space, next to the small cabinet with the same five devices"><figcaption>The same five devices in a 24-unit rack and in this one.</figcaption></figure>
+<section class="ways wide" aria-label="In 3D">
+  <a href="guide/#model"><h2>See it in 3D</h2><p>Turn it, open the door, swap it for the mesh one, or take everything apart.</p><img src="img/way-preview.jpg" width="1240" height="1000" alt="The cabinet in the 3D preview, with its door open"><span class="btn main">Open the 3D preview</span></a>
+  <a href="guide/#build"><h2>Build it in 3D</h2><p>48 steps, from the first cut to the closed door. The building steps play.</p><img src="img/way-guide.jpg" width="1240" height="1000" alt="The frame with its boards and its top in the 3D guide"><span class="btn main">Open the 3D guide</span></a>
 </section>
 
-<section class="film" id="film">
-  <video id="movie" muted loop playsinline preload="none" poster="video/build.jpg" width="1920" height="1080" aria-label="The build, from the first bar to the closed door, and one full turn of the finished cabinet"><source src="video/build.mp4" type="video/mp4"></video>
-  <div class="wrap film-words">
-    <h2>Aluminium inside, printed outside</h2>
-    <p>Eighteen black aluminium bars and two plywood boards carry the gear. The printed panels close it all round. Air comes in through the holes at the sides, and the warm air leaves through the top and, behind the NAS, through the back.</p>
-    <button class="btn" id="movie-key" type="button">Pause</button>
-  </div>
+<section class="why wide" id="why">
+  <img loading="lazy" src="img/compare.jpg" srcset="img/compare-m.jpg 1200w, img/compare.jpg 2400w" sizes="(max-width: 1760px) 100vw, 1760px" width="2400" height="1386" alt="A tall 24-unit rack with five devices and a lot of empty space, next to the small cabinet with the same five devices">
+  <div><h2>Five boxes don’t fill a rack</h2><p>In a full-size rack my NAS, router, switch, modem and battery backup look lost, with empty space and loose cords all around them. So this one is made around the gear.</p></div>
 </section>
 
-<section class="wrap" id="inside">
+<section id="inside">
   <h2>What goes where</h2>
-  <div class="map">
-    <figure><img loading="lazy" src="img/front.jpg" width="2000" height="1500" alt="The cabinet from the front with its clear door"><button type="button" class="dot" style="left: 43.36285714285715%; top: 22.97%" aria-label="1, Router">1</button><button type="button" class="dot" style="left: 19.60285714285714%; top: 30.1%" aria-label="2, Switch">2</button><button type="button" class="dot" style="left: 46.842857142857156%; top: 35.64%" aria-label="3, Patch panel">3</button><button type="button" class="dot" style="left: 34.54%; top: 54.27%" aria-label="4, NAS">4</button><button type="button" class="dot" style="left: 60.73%; top: 46.62%" aria-label="5, Modem">5</button><button type="button" class="dot" style="left: 74.66%; top: 53.5%" aria-label="6, Battery backup">6</button><button type="button" class="dot" style="left: 50.06%; top: 77.09%" aria-label="7, Bricks and cords">7</button><button type="button" class="dot" style="left: 18.96%; top: 10.51%" aria-label="8, Handles">8</button></figure>
-    <ol><li><b>Router</b>The top space of the rack rails. The printed mount is for a UniFi Cloud Gateway Fiber, and any other 10-inch mount fits too.</li><li><b>Switch</b>Its ports face the front, so you see every light. The printed mount is for a UniFi Flex 2.5G with 8 ports.</li><li><b>Patch panel</b>The cables from your rooms end here, and eight short cords take them up to the switch. It fits above a NAS of up to 158 mm.</li><li><b>NAS</b>Up to 158 mm tall under the patch panel, up to 185 mm without it. It stands on its own feet and slides out through its printed cover.</li><li><b>Modem</b>Stands upright, up to 270 mm tall.</li><li><b>Battery backup</b>Keeps everything running when the power goes out. It’s the heaviest thing in here.</li><li><b>Bricks and cords</b>Three plates that click in. Behind them lie the power bricks and all the spare cord.</li><li><b>Handles</b>Aluminium, screwed into the bars. Lift it with two people.</li></ol>
-  </div>
-  <p class="acts"><a class="btn go" href="guide/#model"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.4l8.4 4.8v9.6L12 21.6l-8.4-4.8V7.2zM3.6 7.2L12 12l8.4-4.8M12 12v9.6"/></svg>Look around it in 3D</a></p>
+  <figure class="map"><img loading="lazy" src="img/front.jpg" srcset="img/front-m.jpg 1280w, img/front.jpg 2560w" sizes="(max-width: 1440px) 90vw, 1280px" width="2560" height="1234" alt="The cabinet from the front with its clear door"><svg viewBox="0 0 1280 617" aria-hidden="true"><g class="many"><path d="M288 118 H306 L398.5 133.1"/><circle cx="398.5" cy="133.1" r="4.5"/><text x="274" y="125" text-anchor="end">Router</text><path d="M288 172 H306 L398.5 186.2"/><circle cx="398.5" cy="186.2" r="4.5"/><text x="274" y="179" text-anchor="end">Switch</text><path d="M288 226 H306 L392.7 226.9"/><circle cx="392.7" cy="226.9" r="4.5"/><text x="274" y="233" text-anchor="end">Patch panel</text><path d="M288 340 H306 L407.3 340.4"/><circle cx="407.3" cy="340.4" r="4.5"/><text x="274" y="347" text-anchor="end">NAS with four drives</text><path d="M288 507 H306 L341.8 506.9"/><circle cx="341.8" cy="506.9" r="4.5"/><text x="274" y="514" text-anchor="end">Power bricks and cords</text><path d="M734.5 40 V168.7"/><circle cx="734.5" cy="168.7" r="4.5"/><text x="746" y="41">Modem</text><path d="M998 262 H978 L906.2 282.2"/><circle cx="906.2" cy="282.2" r="4.5"/><text x="1010" y="269">Battery backup</text><path d="M998 416 H978 L949.8 426.2"/><circle cx="949.8" cy="426.2" r="4.5"/><text x="1010" y="423">Clear or mesh door</text></g><g class="few"><circle cx="430" cy="133" r="36"/><text x="430" y="148">1</text><circle cx="560" cy="188" r="36"/><text x="560" y="203">2</text><circle cx="430" cy="234" r="36"/><text x="430" y="249">3</text><circle cx="470" cy="352" r="36"/><text x="470" y="367">4</text><circle cx="734" cy="290" r="36"/><text x="734" y="305">5</text><circle cx="880" cy="340" r="36"/><text x="880" y="355">6</text><circle cx="640" cy="510" r="36"/><text x="640" y="525">7</text><circle cx="342" cy="58" r="36"/><text x="342" y="73">8</text></g></svg></figure>
+  <dl class="rows two" id="places"><div><dt><i>1</i>Router</dt><dd>The top space of the rack rails. The printed mount is for a UniFi Cloud Gateway Fiber, and any other 10-inch mount fits too.</dd></div><div><dt><i>2</i>Switch</dt><dd>Its ports face the front, so you see every light. The printed mount is for a UniFi Flex 2.5G with 8 ports.</dd></div><div><dt><i>3</i>Patch panel</dt><dd>The cables from your rooms end here, and eight short cords take them up to the switch. It fits above a NAS of up to 158 mm.</dd></div><div><dt><i>4</i>NAS</dt><dd>Up to 158 mm tall under the patch panel, up to 185 mm without it. It stands on its own feet and slides out through its printed cover.</dd></div><div><dt><i>5</i>Modem</dt><dd>Stands upright, up to 270 mm tall.</dd></div><div><dt><i>6</i>Battery backup</dt><dd>Keeps everything running when the power goes out. It’s the heaviest thing in here.</dd></div><div><dt><i>7</i>Bricks and cords</dt><dd>Three plates that click in. Behind them lie the power bricks and all the spare cord.</dd></div><div><dt><i>8</i>Handles</dt><dd>Aluminium, screwed into the bars. Lift it with two people.</dd></div></dl>
 </section>
 
-<section class="bay" id="bay">
-  <div class="wrap pair turn">
-    <div class="words">
-      <h2>Where the power bricks go</h2>
-      <p>The NAS, the router and the modem each bring a power brick and two metres of cord. Here they lie strapped to a shelf of their own, behind three plates under the door.</p>
-      <p>Each plate is a single print without screws. Hook its lower edge in, push the top, and two spring arms click it into the frame. To get in, lever it out at the top with a screwdriver.</p>
-      <div class="keys" role="group" aria-label="Look into the bay" id="bay-keys"><button type="button" aria-pressed="true">Closed</button><button type="button" aria-pressed="false">Door open</button><button type="button" aria-pressed="false">Plates off</button></div>
-    </div>
-    <figure class="stack" id="bay-stack"><img loading="lazy" class="on" src="img/bay-1.jpg" width="1800" height="1160" alt="The front of the cabinet, closed"><img loading="lazy" src="img/bay-2.jpg" width="1800" height="1160" alt="The door open, the three plates still on"><img loading="lazy" src="img/bay-3.jpg" width="1800" height="1160" alt="The three plates lie in front of the cabinet, and you see the shelf with the power bricks and their cords"></figure>
-  </div>
-</section>
-
-<section id="places">
-  <div class="wrap"><h2>On a desk, on wheels or on a wall</h2></div>
-  <div class="three">
-    <figure><img loading="lazy" src="img/desk.jpg" width="1200" height="1500" alt="The cabinet on a walnut table"><figcaption><b>Desk</b> Four printed feet with rubber pads. 46 cm tall with its handles.</figcaption></figure>
-    <figure><img loading="lazy" src="img/wheels.jpg" width="1200" height="1500" alt="The cabinet on four wheels, half under a table"><figcaption><b>Wheels</b> Four printed corner plates and four swivel wheels. 49 cm tall with its handles, so it rolls under a desk.</figcaption></figure>
-    <figure><img loading="lazy" src="img/wall.jpg" width="1200" height="1500" alt="The cabinet on a stone wall, above a sideboard"><figcaption><b>Wall</b> Four long screws through the back bars into wooden studs. The cables come in at the top.</figcaption></figure>
-  </div>
-</section>
-
-<section class="wrap" id="doors">
-  <div class="words wide">
-    <h2>Two doors, the same hinges</h2>
-    <p>The clear door shows the lights and keeps most of the dust off. The mesh door lets more air in: by my rough estimate it is about 2 °C cooler inside. To swap them, open the door, lift it 3 cm and hang the other one. Print one or both.</p>
-  </div>
-  <div class="slide" id="slide" style="--at: 52%"><img loading="lazy" src="img/door-clear.jpg" width="2000" height="1500" alt="The cabinet with its clear door"><img loading="lazy" class="over" src="img/door-mesh.jpg" width="2000" height="1500" alt="The same cabinet with its mesh door"><input type="range" min="0" max="100" value="52" aria-label="Clear door on the left, mesh door on the right. Move the line between them"><span class="tag l">Clear</span><span class="tag r">Mesh</span></div>
-</section>
-
-<section class="wrap" id="fit">
-  <div class="words wide">
-    <h2>Will your gear fit?</h2>
-    <p>Pick your devices or type in their sizes. The drawing is to scale, and yellow is the space there is. Most NAS boxes with four bays are taller than 158 mm. They fit only without the patch panel, and <a href="guide/#fit">the guide</a> says what changes then.</p>
-    <p>Does your router make your Wi-Fi? Then leave it outside or use a separate access point, because the metal around it weakens the signal.</p>
-  </div>
-  <div class="fit" id="fit-tool"><noscript>This part needs JavaScript. The free spaces: NAS up to 215 × 158 mm (185 without the patch panel), modem and battery backup side by side up to 215 × 270 mm, all up to 320 mm deep. On the rack rails, one rack unit for each device, up to 240 mm deep.</noscript></div>
-  <p class="fine">Sizes come from the makers’ own pages and data sheets, December 2026. Measure yours before you print. The router and the switch in the pictures are Ubiquiti’s own 3D models. Product names belong to their owners, and this project has nothing to do with them.</p>
-</section>
-
-<section id="build">
-  <div class="wrap">
-    <h2>What it takes to build one</h2>
-    <figure class="laid"><img loading="lazy" src="img/parts.jpg" width="2800" height="2100" alt="Every part of the cabinet laid out in rows: bars, boards, printed panels, door frames, screws and nuts"></figure>
-    <div class="takes">
-      <div><h3>A printer</h3><p>Any one with a bed of 256 × 256 mm. For 250 × 210 mm, such as a Prusa MK4, there are extra files. PETG, 0.2 mm layers. Walls, infill and brim are set, and nothing needs support.</p></div>
-      <div><h3>A few cuts</h3><p>Nine bars, one plywood sheet and one acrylic sheet. Many shops cut them to size for a small fee. Then only the two notches in the floor board are left. There are DXF files for the boards.</p></div>
-      <div><h3>Plain tools</h3><p>A drill, two hex keys, a small saw, a small screwdriver, a file and a square. For the network cables, the tools for plugs and jacks.</p></div>
-      <div><h3>Patience with screws</h3><p>There are 146 short M5 screws alone. The guide has 48 steps in 3D, and you can turn, play and tick off every one.</p></div>
-    </div>
-    <p class="acts"><a class="btn go" href="guide/#build-1"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 5.5H21M11.5 12H21M11.5 18.5H21M3 5.6l2 2 3.4-4M3 12.1l2 2 3.4-4M3 18.6l2 2 3.4-4"/></svg>Start with step 1 in 3D</a><a class="btn" href="guide/#shop">Shopping list</a><a class="btn" href="Homelab-Hutch-building-guide.pdf">Guide as a PDF, 46 pages</a></p>
-    <p class="fine">With the gear in it, it weighs about 30 kg. The strength figures in the guide are computer estimates, not tests. Have someone who knows this kind of work check the design before you use it, above all on a wall. PETG and plywood burn, so have a smoke detector in the room.</p>
-  </div>
-</section>
-
-<section class="wrap" id="files">
-  <h2>Files</h2>
-  <div class="words wide"><p>The same files are on <a href="https://www.printables.com/model/1974795">Printables</a>, sorted into numbered folders with print notes. If you print one, post a photo there. It helps the next person decide.</p></div>
-  <div class="scroll"><table class="files"><thead><tr><th>What</th><th>Format</th><th class="num">Size</th><th></th></tr></thead><tbody><tr><td><b>The cabinet, 27 prints</b><span>One project for Bambu Studio and OrcaSlicer, with walls, infill and brim set for every part</span></td><td>3MF</td><td class="num">1.1 MB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/raw/main/print/homelab-hutch-cabinet-27-beds.3mf">Download</a></td></tr>
-<tr><td><b>Options, 6 prints</b><span>Fillers for the mesh door, slotted cover plates, the top panel for a wall, corner plates for wheels, the NAS cover in two halves</span></td><td>3MF</td><td class="num">448 KB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/raw/main/print/homelab-hutch-options-6-beds.3mf">Download</a></td></tr>
-<tr><td><b>Rack mounts, 5 prints</b><span>For a UniFi Cloud Gateway Fiber and a UniFi Flex 2.5G. Patch panel with a fit test, and its caps</span></td><td>3MF</td><td class="num">110 KB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/raw/main/print/homelab-hutch-rack-mounts-5-beds.3mf">Download</a></td></tr>
-<tr><td><b>Every print on its own</b><span>38 files, the same as in the three projects</span></td><td>3MF</td><td class="num">1.7 MB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/tree/main/print/single-beds">Open</a></td></tr>
-<tr><td><b>For a bed of 250 × 210 mm</b><span>11 files that take the place of the ones with the same number</span></td><td>3MF</td><td class="num">325 KB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/tree/main/print/for-250x210-beds">Open</a></td></tr>
-<tr><td><b>Every printed part</b><span>45 parts the way they lie on the bed, and covers for common NAS boxes</span></td><td>STL</td><td class="num">7.4 MB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/tree/main/stl">Open</a></td></tr>
-<tr><td><b>Every part to change</b><span>Printed parts, boards and door sheets, in the axes of the cabinet</span></td><td>STEP</td><td class="num">21 MB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/tree/main/cad/parts">Open</a></td></tr>
-<tr><td><b>The whole cabinet</b><span>Every bar, screw and nut in its place: clear door, mesh door, on wheels, for a wall</span></td><td>STEP</td><td class="num">20 MB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/tree/main/cad/whole-cabinet">Open</a></td></tr>
-<tr><td><b>Boards and door sheet</b><span>For a laser cutter or a CNC router</span></td><td>DXF</td><td class="num">57 KB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/tree/main/cad/dxf">Open</a></td></tr>
-<tr><td><b>3D guide for offline use</b><span>Unpack it and open the file in any browser</span></td><td>ZIP</td><td class="num">5.9 MB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/raw/main/guide/homelab-hutch-3d-guide-offline.zip">Download</a></td></tr>
-<tr><td><b>Parts list with example links</b><span>What to look for, prices in the USA and in Europe</span></td><td>Page</td><td class="num"></td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/blob/main/PARTS.md">Open</a></td></tr>
-<tr><td><b>Everything at once</b><span>The whole project from GitHub</span></td><td>ZIP</td><td class="num"></td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/archive/refs/heads/main.zip">Download</a></td></tr></tbody></table></div>
-</section>
-
-<section class="wrap pair" id="yours">
+<section class="bleed" id="bay">
   <div class="words">
-    <h2>Change it and pass it on</h2>
-    <p>Every part is here as a STEP file, and so is the whole cabinet with all its screws. Open it, change what you need, and put your version online for the next person.</p>
-    <p>These would help the most:</p>
-    <ul><li>Photos of a finished one, and what you would do differently.</li><li>A version 22 mm taller, so a Synology, QNAP, Asustor or UGREEN NAS fits under the patch panel.</li><li>Mounts for more routers and switches.</li><li>A top panel that carries a fan.</li><li>The router mount, switch mount, patch panel and NAS cover with slots for M6 screws, for rails sold in Europe.</li></ul>
-    <p class="acts"><a class="btn" href="https://github.com/SirSnipesalot/homelab-hutch/issues">Ideas and questions</a><a class="btn" href="https://github.com/SirSnipesalot/homelab-hutch/discussions">Show your build</a><a class="btn" href="https://www.printables.com/model/1974795">Post it on Printables</a></p>
+    <h2>Where the cords go</h2>
+    <p>The NAS, the router and the modem each bring a power brick and two metres of cord. Here they lie strapped to a shelf of their own, behind three plates under the door.</p>
+    <p>Each plate is a single print without screws. Hook its lower edge in, push the top, and two spring arms click it into the frame. To get in, lever it out at the top with a screwdriver.</p>
+    <div class="keys" role="group" aria-label="Look into the bay" id="bay-keys"><button type="button" aria-pressed="false">Closed</button><button type="button" aria-pressed="false">Door open</button><button type="button" aria-pressed="true">Plates off</button></div>
   </div>
-  <div class="words lic">
-    <h3>The licence in plain words</h3>
+  <figure class="stack" id="bay-stack"><img loading="lazy" class="on" src="img/bay-1.jpg" width="1800" height="1160" alt="The front of the cabinet, closed"><img loading="lazy" class="on" src="img/bay-2.jpg" width="1800" height="1160" alt="The door open, the three plates still on"><img loading="lazy" class="on" src="img/bay-3.jpg" width="1800" height="1160" alt="The three plates lie in front of the cabinet, and you see the shelf with the power bricks and their cords"></figure>
+</section>
+
+<figure class="macro full"><img loading="lazy" src="img/macro.jpg" srcset="img/macro-m.jpg 1440w, img/macro.jpg 2880w" sizes="100vw" width="2880" height="1875" alt="White patch cords and green port lights, close up"></figure>
+
+<section class="head" id="film">
+  <h2>Aluminium inside, printed outside</h2>
+  <div><p>Eighteen black aluminium bars and two plywood boards carry the gear. The printed panels close it all round. Air comes in through the holes at the sides, and the warm air leaves through the top and, behind the NAS, through the back.</p><button class="plain" id="movie-key" type="button">Pause</button></div>
+</section>
+<video class="wide" id="movie" muted loop playsinline preload="none" poster="video/build.jpg" width="1920" height="1080" aria-label="The build, from the first bar to the closed door, and one full turn of the finished cabinet"><source src="video/build.mp4" type="video/mp4"></video>
+
+<section class="head" id="doors">
+  <h2>Two doors, the same hinges</h2>
+  <p>The clear door shows the lights and keeps most of the dust off. The mesh door lets more air in: by my rough estimate it is about 2 °C cooler inside. To swap them, open the door, lift it 3 cm and hang the other one.</p>
+</section>
+<figure class="both"><img loading="lazy" src="img/doors.jpg" srcset="img/doors-m.jpg 1280w, img/doors.jpg 2560w" sizes="(max-width: 1440px) 90vw, 1280px" width="2560" height="1152" alt="The cabinet with its clear door, and the same cabinet with its metal mesh door"><figcaption><span>Clear</span><span>Metal mesh</span></figcaption></figure>
+
+<section class="three wide" aria-label="On a desk, on wheels or on a wall">
+  <figure><img loading="lazy" src="img/desk.jpg" width="1200" height="1412" alt="The cabinet on a dark table by a window"><figcaption><b>Desk</b>Four printed feet with rubber pads. 46 cm tall with its handles.</figcaption></figure>
+  <figure><img loading="lazy" src="img/wheels.jpg" width="1200" height="1412" alt="The cabinet on four wheels, half under a table"><figcaption><b>Wheels</b>Four corner plates with swivel wheels. 49 cm tall, so it rolls under a desk.</figcaption></figure>
+  <figure><img loading="lazy" src="img/wall.jpg" width="1200" height="1412" alt="The cabinet on a stone wall"><figcaption><b>Wall</b>Four long screws through the back bars into wooden studs. The cables come in at the top.</figcaption></figure>
+</section>
+
+<section class="fits" id="fit">
+  <div class="words">
+    <h2>Will your gear fit?</h2>
+    <p>Pick your devices or type in their sizes. The drawing is to scale, and the dashed line is the space there is. Most NAS boxes with four bays are taller than 158 mm. They fit only without the patch panel, and <a href="guide/#fit">the guide</a> says what changes then.</p>
+  </div>
+  <div class="fit" id="fit-tool"><noscript>This part needs JavaScript. The free spaces: NAS up to 215 × 158 mm (185 without the patch panel), modem and battery backup side by side up to 215 × 270 mm, all up to 320 mm deep. On the rack rails, one rack unit for each device, up to 240 mm deep.</noscript></div>
+  <div class="fine"><p>Does your router make your Wi-Fi? Then leave it outside or use a separate access point, because the metal around it weakens the signal.</p><p>Sizes come from the makers’ own pages and data sheets, December 2026. Measure yours before you print.</p></div>
+</section>
+
+<figure class="laid wide"><img loading="lazy" src="img/parts.jpg" srcset="img/parts-m.jpg 1440w, img/parts.jpg 2880w" sizes="(max-width: 1760px) 100vw, 1760px" width="2880" height="2160" alt="Every part of the cabinet laid out in rows: bars, boards, printed panels, door frames, screws and nuts"></figure>
+
+<section class="split" id="build">
+  <div>
+    <h2>What it takes</h2>
+    <p class="acts"><a class="btn main" href="guide/#build-1">Start with step 1 in 3D</a><a href="guide/#shop">Shopping list</a><a href="Homelab-Hutch-building-guide.pdf">Guide as a PDF, 46 pages</a></p>
+  </div>
+  <div>
+    <dl class="rows large">
+      <div><dt>A printer</dt><dd>With a bed of 256 × 256 mm. For 250 × 210 mm, such as a Prusa MK4, there are extra files. PETG, 0.2 mm layers, no supports.</dd></div>
+      <div><dt>A few cuts</dt><dd>Nine bars, one plywood sheet and one acrylic sheet. Many shops cut them to size for a small fee. There are DXF files for the boards.</dd></div>
+      <div><dt>Plain tools</dt><dd>A drill, two hex keys, a small saw, a small screwdriver, a file and a square. For the network cables, the tools for plugs and jacks.</dd></div>
+      <div><dt>Patience</dt><dd>There are 146 short M5 screws alone.</dd></div>
+    </dl>
+    <p class="fine">With the gear in it, it weighs about 30 kg. The strength figures in the guide are computer estimates, not tests. Have someone who knows this kind of work check the design before you use it, above all on a wall. PETG and plywood burn, so have a smoke detector in the room.</p>
+  </div>
+</section>
+
+<section id="files">
+  <div class="line"><h2>Files</h2><p>Also on <a href="https://www.printables.com/model/1974795">Printables</a> and <a href="https://github.com/SirSnipesalot/homelab-hutch">GitHub</a></p></div>
+  <table class="files"><thead><tr><th>What</th><th>Good to know</th><th>Format</th><th class="num">Size</th><th></th></tr></thead><tbody><tr><td>The cabinet, 27 prints</td><td>One project for Bambu Studio and OrcaSlicer, with walls, infill and brim set for every part</td><td>3MF</td><td class="num">1.1 MB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/raw/main/print/homelab-hutch-cabinet-27-beds.3mf">Download</a></td></tr>
+<tr><td>Options, 6 prints</td><td>Fillers for the mesh door, slotted cover plates, the top panel for a wall, corner plates for wheels, the NAS cover in two halves</td><td>3MF</td><td class="num">448 KB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/raw/main/print/homelab-hutch-options-6-beds.3mf">Download</a></td></tr>
+<tr><td>Rack mounts, 5 prints</td><td>For a UniFi Cloud Gateway Fiber and a UniFi Flex 2.5G. Patch panel with a fit test, and its caps</td><td>3MF</td><td class="num">110 KB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/raw/main/print/homelab-hutch-rack-mounts-5-beds.3mf">Download</a></td></tr>
+<tr><td>Every print on its own</td><td>38 files, the same as in the three projects</td><td>3MF</td><td class="num">1.7 MB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/tree/main/print/single-beds">Open</a></td></tr>
+<tr><td>For a bed of 250 × 210 mm</td><td>11 files that take the place of the ones with the same number</td><td>3MF</td><td class="num">325 KB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/tree/main/print/for-250x210-beds">Open</a></td></tr>
+<tr><td>Every printed part</td><td>45 parts the way they lie on the bed, and covers for common NAS boxes</td><td>STL</td><td class="num">7.4 MB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/tree/main/stl">Open</a></td></tr>
+<tr><td>Every part to change</td><td>Printed parts, boards and door sheets, in the axes of the cabinet</td><td>STEP</td><td class="num">21 MB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/tree/main/cad/parts">Open</a></td></tr>
+<tr><td>The whole cabinet</td><td>Every bar, screw and nut in its place: clear door, mesh door, on wheels, for a wall</td><td>STEP</td><td class="num">20 MB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/tree/main/cad/whole-cabinet">Open</a></td></tr>
+<tr><td>Boards and door sheet</td><td>For a laser cutter or a CNC router</td><td>DXF</td><td class="num">57 KB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/tree/main/cad/dxf">Open</a></td></tr>
+<tr><td>3D guide for offline use</td><td>Unpack it and open the file in any browser</td><td>ZIP</td><td class="num">5.9 MB</td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/raw/main/guide/homelab-hutch-3d-guide-offline.zip">Download</a></td></tr>
+<tr><td>Parts list with example links</td><td>What to look for, prices in the USA and in Europe</td><td>Page</td><td class="num"></td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/blob/main/PARTS.md">Open</a></td></tr>
+<tr><td>Everything at once</td><td>The whole project from GitHub</td><td>ZIP</td><td class="num"></td><td><a href="https://github.com/SirSnipesalot/homelab-hutch/archive/refs/heads/main.zip">Download</a></td></tr></tbody></table>
+</section>
+
+<section class="split" id="yours">
+  <h2>Change it and pass it on</h2>
+  <div>
+    <p>Every part is here as a STEP file, and so is the whole cabinet with all its screws. Open it, change what you need, and put your version online for the next person. These would help the most:</p>
+    <ul><li>Photos of a finished one, and what you would do differently.</li><li>A version 22 mm taller, so a Synology, QNAP, Asustor or UGREEN NAS fits under the patch panel.</li><li>Mounts for more routers and switches.</li><li>A top panel that carries a fan.</li><li>The router mount, switch mount, patch panel and NAS cover with slots for M6 screws, for rails sold in Europe.</li></ul>
     <p><b>You may</b> build it, change it and share it, as long as you name SirSnipesalot and this project as the source.</p>
     <p><b>What you share</b> has to carry the same licence.</p>
     <p><b>You may not</b> make money with it. That covers selling the files, the prints, kits or finished cabinets, and using it in a business. For that you need a separate licence from me. <a href="https://github.com/SirSnipesalot/homelab-hutch/issues/new?template=4-licence.yml">Ask me</a>.</p>
-    <p class="fine"><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></p>
+    <p class="links"><a href="https://github.com/SirSnipesalot/homelab-hutch/issues">Ideas and questions</a><a href="https://github.com/SirSnipesalot/homelab-hutch/discussions">Show your build</a><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></p>
+    <p class="fine">The router and the switch in the pictures are Ubiquiti’s own 3D models. Product names belong to their owners, and this project has nothing to do with them.</p>
   </div>
 </section>
 </main>
 
-<footer><div class="wrap"><span>Homelab Hutch 1.1, by SirSnipesalot</span><a href="https://github.com/SirSnipesalot/homelab-hutch">GitHub</a><a href="https://www.printables.com/model/1974795">Printables</a><a href="guide/#model">3D preview</a><a href="guide/#build">3D guide</a><a href="Homelab-Hutch-building-guide.pdf">PDF</a></div></footer>
-<script>window.GEAR = [{"n":"Synology DS223j","k":"nas","w":100,"d":225.5,"h":165},{"n":"Synology DS224+","k":"nas","w":108,"d":232.2,"h":165},{"n":"Synology DS225+","k":"nas","w":108,"d":232.2,"h":165},{"n":"Synology DS423+","k":"nas","w":199,"d":223,"h":166},{"n":"Synology DS425+","k":"nas","w":199,"d":223,"h":166},{"n":"Synology DS923+","k":"nas","w":199,"d":223,"h":166},{"n":"Synology DS925+","k":"nas","w":199,"d":223,"h":166},{"n":"QNAP TS-233","k":"nas","w":91.7,"d":157.6,"h":186,"note":"Without its feet, so measure yours."},{"n":"QNAP TS-264","k":"nas","w":105,"d":226.5,"h":165,"note":"Without its feet, so measure yours."},{"n":"QNAP TS-464","k":"nas","w":170,"d":226.5,"h":165,"note":"Without its feet, so measure yours."},{"n":"UGREEN NASync DXP2800","k":"nas","w":109,"d":231,"h":177},{"n":"UGREEN NASync DXP2800 GT","k":"nas","w":109.4,"d":231.8,"h":178.4},{"n":"UGREEN NASync DXP4800","k":"nas","w":178,"d":257.5,"h":178},{"n":"UGREEN NASync DXP4800 Plus","k":"nas","w":178,"d":257.5,"h":178},{"n":"UGREEN NASync DXP4800 Pro / DXP4800 GT","k":"nas","w":178,"d":257.5,"h":178},{"n":"TerraMaster F2-425","k":"nas","w":119,"d":222,"h":154},{"n":"TerraMaster F2-425 Plus","k":"nas","w":122,"d":219,"h":150},{"n":"TerraMaster F4-424 Pro","k":"nas","w":179,"d":222,"h":154},{"n":"TerraMaster F4-425","k":"nas","w":179,"d":222,"h":154},{"n":"TerraMaster F4-425 Plus","k":"nas","w":181,"d":219,"h":150},{"n":"Asustor AS5402T","k":"nas","w":114,"d":230,"h":170},{"n":"Asustor AS5404T","k":"nas","w":174,"d":230,"h":170},{"n":"Asustor AS6704T / AS6704T v2","k":"nas","w":170,"d":230,"h":185.5},{"n":"Beelink ME mini","k":"nas","w":99,"d":99,"h":99},{"n":"LincStation N2","k":"nas","w":210.1,"d":151.9,"h":35.1,"note":"About 40 mm tall with its feet."},{"n":"CyberPower CP850PFCLCD","k":"ups","w":99,"d":259,"h":246},{"n":"CyberPower CP1000PFCLCD","k":"ups","w":100,"d":260,"h":246},{"n":"CyberPower CP1500PFCLCD","k":"ups","w":99,"d":356,"h":279},{"n":"CyberPower CP1350AVRLCD3 / CP1500AVRLCD3","k":"ups","w":100,"d":350,"h":259},{"n":"CyberPower BRG1000AVRLCD","k":"ups","w":99,"d":259,"h":246},{"n":"CyberPower BRG1500AVRLCD2","k":"ups","w":100,"d":350,"h":259},{"n":"CyberPower CP600LCD","k":"ups","w":279,"d":173,"h":89,"note":"Lies flat."},{"n":"CyberPower CP685AVRLCD","k":"ups","w":279,"d":173,"h":89,"note":"Lies flat."},{"n":"CyberPower EC650LCD","k":"ups","w":269,"d":150,"h":79,"note":"Lies flat."},{"n":"CyberPower EC850LCD","k":"ups","w":310,"d":178,"h":79,"note":"Lies flat."},{"n":"APC Back-UPS BE600M1","k":"ups","w":274,"d":105,"h":139},{"n":"APC Back-UPS BE850G2","k":"ups","w":327,"d":105,"h":139},{"n":"APC Back-UPS Pro BR1000MS","k":"ups","w":100,"d":368,"h":260},{"n":"APC Back-UPS Pro BR1500MS2","k":"ups","w":100,"d":368,"h":260},{"n":"APC Back-UPS Pro BX1500M","k":"ups","w":100,"d":382,"h":250},{"n":"Eaton 3S Gen2 700","k":"ups","w":335,"d":170,"h":86,"note":"Lies flat."},{"n":"Eaton 3S Gen2 850","k":"ups","w":335,"d":170,"h":86,"note":"Lies flat."},{"n":"Eaton Ellipse PRO 850","k":"ups","w":82,"d":285,"h":260},{"n":"EcoFlow RIVER 3","k":"ups","w":255,"d":212,"h":113},{"n":"EcoFlow RIVER 3 Plus","k":"ups","w":234,"d":232,"h":146},{"n":"UniFi UPS Tower","k":"ups","w":99,"d":288,"h":280.5},{"n":"ARRIS SURFboard S33","k":"modem","w":41.9,"d":133.1,"h":133.1},{"n":"ARRIS SURFboard S34","k":"modem","w":41.9,"d":133.1,"h":133.1},{"n":"Motorola MB8611","k":"modem","w":57,"d":184,"h":200},{"n":"NETGEAR Nighthawk CM2000","k":"modem","w":94,"d":172,"h":208},{"n":"NETGEAR Nighthawk CM3000","k":"modem","w":94,"d":172,"h":208},{"n":"Hitron CODA56","k":"modem","w":51.1,"d":171,"h":171},{"n":"Xfinity XB7","k":"modem","w":101.6,"d":101.6,"h":209.6},{"n":"Xfinity XB10","k":"modem","w":100,"d":180,"h":234,"note":"Measured from photos, so allow 3 mm."},{"n":"Nokia XS-010X-Q fiber box","k":"modem","w":135,"d":135,"h":30},{"n":"FRITZ!Box 7590 AX","k":"modem","w":254,"d":191,"h":63,"note":"It makes your Wi-Fi. A cabinet weakens the signal."},{"n":"FRITZ!Box 5690 Pro","k":"modem","w":268,"d":75,"h":170,"note":"It makes your Wi-Fi. A cabinet weakens the signal."},{"n":"Verizon Router CR1000A","k":"router","w":119.9,"d":119.9,"h":250.2,"note":"It makes your Wi-Fi. A cabinet weakens the signal."},{"n":"gFiber Wi-Fi 7 Router / Wi-Fi 6E Router","k":"router","w":83.8,"d":198.1,"h":231.1,"note":"It makes your Wi-Fi. A cabinet weakens the signal."},{"n":"UniFi Cloud Gateway Ultra","k":"router","w":141.8,"d":127.6,"h":30},{"n":"UniFi Cloud Gateway Max","k":"router","w":141.8,"d":127.6,"h":30},{"n":"UniFi Cloud Gateway Fiber","k":"router","w":212.8,"d":127.6,"h":30},{"n":"UniFi Dream Router 7","k":"router","w":110,"d":110,"h":184.1,"note":"It makes your Wi-Fi. A cabinet weakens the signal."},{"n":"UniFi Flex 2.5G (8 port)","k":"switch","w":212.9,"d":76,"h":33.5},{"n":"UniFi Flex 2.5G PoE (8 port)","k":"switch","w":212.9,"d":99.4,"h":33.5},{"n":"UniFi Lite 8 PoE","k":"switch","w":163.7,"d":99.6,"h":31.7},{"n":"UniFi Lite 16 PoE","k":"switch","w":192,"d":185,"h":44},{"n":"MikroTik RB5009UG+S+IN","k":"router","w":220,"d":125,"h":22},{"n":"MikroTik hEX S (2025)","k":"router","w":113,"d":89,"h":28},{"n":"MikroTik CRS305-1G-4S+IN","k":"switch","w":141,"d":115,"h":28},{"n":"MikroTik CRS310-8G+2S+IN","k":"switch","w":200,"d":206.1,"h":44,"note":"Without its feet."},{"n":"TP-Link TL-SG108-M2","k":"switch","w":226,"d":131,"h":35},{"n":"TP-Link TL-SG108PE","k":"switch","w":158,"d":101,"h":25},{"n":"TP-Link Omada SG2008P","k":"switch","w":209,"d":126,"h":26},{"n":"Firewalla Gold SE","k":"router","w":130,"d":100,"h":26},{"n":"Firewalla Gold Plus","k":"router","w":130,"d":110,"h":34},{"n":"Netgate 2100","k":"router","w":172.7,"d":108,"h":42.2},{"n":"Netgate 4200","k":"router","w":220,"d":180,"h":60},{"n":"Protectli Vault Pro VP2420","k":"router","w":146,"d":127,"h":50},{"n":"Protectli Vault Pro VP2440","k":"router","w":152,"d":170,"h":53},{"n":"Raspberry Pi 5 in the official case","k":"pc","w":98.5,"d":70.3,"h":33},{"n":"Apple Mac mini (M4)","k":"pc","w":127,"d":127,"h":50},{"n":"ASUS NUC 14 Pro (tall)","k":"pc","w":117,"d":112,"h":54},{"n":"Lenovo ThinkCentre M70q Gen 6 (Tiny)","k":"pc","w":179,"d":182.9,"h":36.5},{"n":"Beelink EQ14","k":"pc","w":126,"d":126,"h":39},{"n":"Minisforum MS-01","k":"pc","w":189,"d":196,"h":48}];</script>
+<footer><span>Homelab Hutch 1.1, by SirSnipesalot</span><a href="https://github.com/SirSnipesalot/homelab-hutch">GitHub</a><a href="https://www.printables.com/model/1974795">Printables</a><a href="guide/#model">3D preview</a><a href="guide/#build">3D guide</a><a href="Homelab-Hutch-building-guide.pdf">PDF</a></footer>
+<script>window.GEAR = [{"n":"Synology DS223j","k":"nas","w":100,"d":225.5,"h":165},{"n":"Synology DS224+","k":"nas","w":108,"d":232.2,"h":165},{"n":"Synology DS225+","k":"nas","w":108,"d":232.2,"h":165},{"n":"Synology DS423+","k":"nas","w":199,"d":223,"h":166},{"n":"Synology DS425+","k":"nas","w":199,"d":223,"h":166},{"n":"Synology DS923+","k":"nas","w":199,"d":223,"h":166},{"n":"Synology DS925+","k":"nas","w":199,"d":223,"h":166},{"n":"QNAP TS-233","k":"nas","w":91.7,"d":157.6,"h":186,"note":"Without its feet, so measure yours."},{"n":"QNAP TS-264","k":"nas","w":105,"d":226.5,"h":165,"note":"Without its feet, so measure yours."},{"n":"QNAP TS-464","k":"nas","w":170,"d":226.5,"h":165,"note":"Without its feet, so measure yours."},{"n":"UGREEN NASync DXP2800","k":"nas","w":109,"d":231,"h":177},{"n":"UGREEN NASync DXP2800 GT","k":"nas","w":109.4,"d":231.8,"h":178.4},{"n":"UGREEN NASync DXP4800","k":"nas","w":178,"d":257.5,"h":178},{"n":"UGREEN NASync DXP4800 Plus","k":"nas","w":178,"d":257.5,"h":178},{"n":"UGREEN NASync DXP4800 Pro / DXP4800 GT","k":"nas","w":178,"d":257.5,"h":178},{"n":"TerraMaster F2-425","k":"nas","w":119,"d":222,"h":154},{"n":"TerraMaster F2-425 Plus","k":"nas","w":122,"d":219,"h":150},{"n":"TerraMaster F4-424 Pro","k":"nas","w":179,"d":222,"h":154},{"n":"TerraMaster F4-425","k":"nas","w":179,"d":222,"h":154},{"n":"TerraMaster F4-425 Plus","k":"nas","w":181,"d":219,"h":150},{"n":"Asustor AS5402T","k":"nas","w":114,"d":230,"h":170},{"n":"Asustor AS5404T","k":"nas","w":174,"d":230,"h":170},{"n":"Asustor AS6704T / AS6704T v2","k":"nas","w":170,"d":230,"h":185.5},{"n":"Beelink ME mini","k":"nas","w":99,"d":99,"h":99},{"n":"LincStation N2","k":"nas","w":210.1,"d":151.9,"h":35.1,"note":"About 40 mm tall with its feet."},{"n":"CyberPower CP850PFCLCD","k":"ups","w":99,"d":259,"h":246},{"n":"CyberPower CP1000PFCLCD","k":"ups","w":100,"d":260,"h":246},{"n":"CyberPower CP1500PFCLCD","k":"ups","w":99,"d":356,"h":279},{"n":"CyberPower CP1350AVRLCD3 / CP1500AVRLCD3","k":"ups","w":100,"d":350,"h":259},{"n":"CyberPower BRG1000AVRLCD","k":"ups","w":99,"d":259,"h":246},{"n":"CyberPower BRG1500AVRLCD2","k":"ups","w":100,"d":350,"h":259},{"n":"CyberPower CP600LCD","k":"ups","w":279,"d":173,"h":89,"note":"Lies flat."},{"n":"CyberPower CP685AVRLCD","k":"ups","w":279,"d":173,"h":89,"note":"Lies flat."},{"n":"CyberPower EC650LCD","k":"ups","w":269,"d":150,"h":79,"note":"Lies flat."},{"n":"CyberPower EC850LCD","k":"ups","w":310,"d":178,"h":79,"note":"Lies flat."},{"n":"APC Back-UPS BE600M1","k":"ups","w":274,"d":105,"h":139},{"n":"APC Back-UPS BE850G2","k":"ups","w":327,"d":105,"h":139},{"n":"APC Back-UPS Pro BR1000MS","k":"ups","w":100,"d":368,"h":260},{"n":"APC Back-UPS Pro BR1500MS2","k":"ups","w":100,"d":368,"h":260},{"n":"APC Back-UPS Pro BX1500M","k":"ups","w":100,"d":382,"h":250},{"n":"Eaton 3S Gen2 700","k":"ups","w":335,"d":170,"h":86,"note":"Lies flat."},{"n":"Eaton 3S Gen2 850","k":"ups","w":335,"d":170,"h":86,"note":"Lies flat."},{"n":"Eaton Ellipse PRO 850","k":"ups","w":82,"d":285,"h":260},{"n":"EcoFlow RIVER 3","k":"ups","w":255,"d":212,"h":113},{"n":"EcoFlow RIVER 3 Plus","k":"ups","w":234,"d":232,"h":146},{"n":"UniFi UPS Tower","k":"ups","w":99,"d":288,"h":280.5},{"n":"ARRIS SURFboard S33","k":"modem","w":41.9,"d":133.1,"h":133.1},{"n":"ARRIS SURFboard S34","k":"modem","w":41.9,"d":133.1,"h":133.1},{"n":"Motorola MB8611","k":"modem","w":57,"d":184,"h":200},{"n":"NETGEAR Nighthawk CM2000","k":"modem","w":94,"d":172,"h":208},{"n":"NETGEAR Nighthawk CM3000","k":"modem","w":94,"d":172,"h":208},{"n":"Hitron CODA56","k":"modem","w":51.1,"d":171,"h":171},{"n":"Xfinity XB7","k":"modem","w":101.6,"d":101.6,"h":209.6},{"n":"Xfinity XB10","k":"modem","w":100,"d":180,"h":234,"note":"Measured from photos, so allow 3 mm."},{"n":"Nokia XS-010X-Q fiber box","k":"modem","w":135,"d":135,"h":30},{"n":"FRITZ!Box 7590 AX","k":"modem","w":254,"d":191,"h":63,"note":"It makes your Wi-Fi. A cabinet weakens the signal."},{"n":"FRITZ!Box 5690 Pro","k":"modem","w":268,"d":75,"h":170,"note":"It makes your Wi-Fi. A cabinet weakens the signal."},{"n":"Verizon Router CR1000A","k":"router","w":119.9,"d":119.9,"h":250.2,"note":"It makes your Wi-Fi. A cabinet weakens the signal."},{"n":"gFiber Wi-Fi 7 Router / Wi-Fi 6E Router","k":"router","w":83.8,"d":198.1,"h":231.1,"note":"It makes your Wi-Fi. A cabinet weakens the signal."},{"n":"UniFi Cloud Gateway Ultra","k":"router","w":141.8,"d":127.6,"h":30},{"n":"UniFi Cloud Gateway Max","k":"router","w":141.8,"d":127.6,"h":30},{"n":"UniFi Cloud Gateway Fiber","k":"router","w":212.8,"d":127.6,"h":30},{"n":"UniFi Dream Router 7","k":"router","w":110,"d":110,"h":184.1,"note":"It makes your Wi-Fi. A cabinet weakens the signal."},{"n":"UniFi Flex 2.5G (8 port)","k":"switch","w":212.9,"d":76,"h":33.5},{"n":"UniFi Flex 2.5G PoE (8 port)","k":"switch","w":212.9,"d":99.4,"h":33.5},{"n":"UniFi Lite 8 PoE","k":"switch","w":163.7,"d":99.6,"h":31.7},{"n":"UniFi Lite 16 PoE","k":"switch","w":192,"d":185,"h":44},{"n":"MikroTik RB5009UG+S+IN","k":"router","w":220,"d":125,"h":22},{"n":"MikroTik hEX S (2025)","k":"router","w":113,"d":89,"h":28},{"n":"MikroTik CRS305-1G-4S+IN","k":"switch","w":141,"d":115,"h":28},{"n":"MikroTik CRS310-8G+2S+IN","k":"switch","w":200,"d":206.1,"h":44,"note":"Without its feet."},{"n":"TP-Link TL-SG108-M2","k":"switch","w":226,"d":131,"h":35},{"n":"TP-Link TL-SG108PE","k":"switch","w":158,"d":101,"h":25},{"n":"TP-Link Omada SG2008P","k":"switch","w":209,"d":126,"h":26},{"n":"Firewalla Gold SE","k":"router","w":130,"d":100,"h":26},{"n":"Firewalla Gold Plus","k":"router","w":130,"d":110,"h":34},{"n":"Netgate 2100","k":"router","w":172.7,"d":108,"h":42.2},{"n":"Netgate 4200","k":"router","w":220,"d":180,"h":60},{"n":"Protectli Vault Pro VP2420","k":"router","w":146,"d":127,"h":50},{"n":"Protectli Vault Pro VP2440","k":"router","w":152,"d":170,"h":53},{"n":"Raspberry Pi 5 in the official case","k":"pc","w":98.5,"d":70.3,"h":33},{"n":"Apple Mac mini (M4)","k":"pc","w":127,"d":127,"h":50},{"n":"ASUS NUC 14 Pro (tall)","k":"pc","w":117,"d":112,"h":54},{"n":"Lenovo ThinkCentre M70q Gen 6 (Tiny)","k":"pc","w":179,"d":182.9,"h":36.5},{"n":"Beelink EQ14","k":"pc","w":126,"d":126,"h":39},{"n":"Minisforum MS-01","k":"pc","w":189,"d":196,"h":48}];</script>
 <script src="js/cover.js"></script>
 <script src="js/fit.js"></script>
 <script src="js/home.js"></script>
