@@ -7,9 +7,9 @@ A small server rack for a home network. It holds a 4-bay NAS, a router, a switch
 <a href="https://sirsnipesalot.github.io/homelab-hutch/guide/#model"><img src="docs/pictures/see-it-in-3d.gif" width="49.4%" alt="Open the 3D preview: turn the cabinet, open the door and take it apart"></a>
 <a href="https://sirsnipesalot.github.io/homelab-hutch/guide/#build"><img src="docs/pictures/build-it-in-3d.gif" width="49.4%" alt="Open the 3D guide: 48 steps, from the first cut to the closed door"></a>
 
-**[3D preview](https://sirsnipesalot.github.io/homelab-hutch/guide/#model)** | **[3D guide](https://sirsnipesalot.github.io/homelab-hutch/guide/#build)** | **[Will your gear fit?](https://sirsnipesalot.github.io/homelab-hutch/#fit)** | [Building guide as a PDF, 46 pages](docs/Homelab-Hutch-building-guide.pdf) | [On Printables](https://www.printables.com/model/1974795)
+**[3D preview](https://sirsnipesalot.github.io/homelab-hutch/guide/#model)** | **[3D guide](https://sirsnipesalot.github.io/homelab-hutch/guide/#build)** | **[Will your gear fit?](https://sirsnipesalot.github.io/homelab-hutch/#fit)** | [Building guide as a PDF, 47 pages](docs/Homelab-Hutch-building-guide.pdf) | [On Printables](https://www.printables.com/model/1974795)
 
-> This picture and all the others are renders of the CAD files. If you build one, please show me.
+> If you build one, please show me.
 
 ## Why
 
@@ -108,4 +108,4 @@ Homelab Hutch by SirSnipesalot is licensed under [CC BY-NC-SA 4.0](LICENSE). In 
 - **What you share** has to carry the same licence.
 - **You may not** make money with it. That covers selling the files, the prints, kits or finished cabinets, and using it in a business. For that you need a separate licence from me: [ask me here](https://github.com/SirSnipesalot/homelab-hutch/issues/new?template=4-licence.yml).
 
-The website uses the font IBM Plex Sans, which has [its own licence](docs/fonts/OFL.txt). The router and the switch in the pictures are Ubiquiti's own 3D models, and the CAD files have plain stand-ins in their place. Product and company names belong to their owners. This project has nothing to do with them.
+The website uses the font IBM Plex Sans, which has [its own licence](docs/fonts/OFL.txt).

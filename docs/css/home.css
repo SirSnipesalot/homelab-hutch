@@ -96,7 +96,19 @@ main .lead { margin: 0 0 22px; font-size: clamp(22px, 2.16vw, 33px); line-height
 .fits .fit-rows { grid-column: 2; grid-row: 2; margin-top: 8px; }
 .fits .fit-cover { grid-column: 1; grid-row: 3; padding-top: 36px; }
 .fits .fine { grid-column: 2; grid-row: 3; padding-top: 36px; }
-.laid { margin-top: var(--gap); }
+
+/* ---- what you print, what you buy: the names are text, on a phone numbers with a list */
+.laid { display: grid; gap: 8px; margin-top: var(--gap); }
+.laid figure { position: relative; container-type: inline-size; }
+.laid figure > div { position: relative; }
+.laid h2 { position: absolute; z-index: 1; left: 7.8%; top: 3.5%; font-size: 24px; font-size: max(24px, 4.15cqw); line-height: 1.14; letter-spacing: -.024em; }
+.laid svg { position: absolute; left: 0; top: 0; width: 100%; height: auto; font-family: var(--font); fill: var(--ink); }
+.laid text { font-weight: 500; }
+.laid .many text + text { font-weight: 400; fill: var(--soft); }
+.laid .few { display: none; font-size: 80px; text-anchor: middle; }
+.laid .few text { font-weight: 600; }
+.laid circle { fill: #fff; stroke: var(--ink); stroke-width: 7; }
+.laid ol { display: none; }
 
 /* ---- what it takes, files, yours */
 .split { display: grid; grid-template-columns: minmax(0, 470px) minmax(0, 1fr); gap: 32px clamp(32px, 5vw, 72px); align-items: start; }
@@ -123,6 +135,7 @@ main .acts .btn.main { color: #fff; }
 footer { display: flex; flex-wrap: wrap; gap: 10px 28px; width: min(1280px, 100% - 2 * var(--m)); margin: var(--gap) auto 0; padding: 26px 0 40px; border-top: 1px solid var(--ink); font-size: 17px; }
 footer span { flex: 1 1 260px; color: var(--soft); }
 
+@media (min-width: 1500px) { main > .laid { grid-column: wide; grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 1000px) { .intro, .fits { grid-template-columns: minmax(0, 1fr); } .fits > *, .fits .fit > * { grid-column: 1 !important; grid-row: auto !important; } .fits .fit-draw { margin: 14px 0 26px; } .rows.large > div { grid-template-columns: 130px minmax(0, 1fr); font-size: 18px; } }
 @media (max-width: 860px) {
   main > .bleed { grid-column: text; }
@@ -145,6 +158,17 @@ footer span { flex: 1 1 260px; color: var(--soft); }
   .map .few text { font-size: 30px; transform: translateY(-4px); }
   .rows.two i { display: inline-block; min-width: 1.35em; font-style: normal; font-weight: 600; }
   .files td:nth-child(3), .files td:nth-child(4) { display: none; }
+}
+@media (max-width: 700px) {
+  main > .laid { grid-column: wide; gap: 34px; }
+  .laid h2 { position: static; margin: 0 calc(var(--m) - 8px) 14px; font-size: 32px; line-height: 1.08; letter-spacing: -.028em; }
+  .laid .many { display: none; }
+  .laid .few { display: block; }
+  .laid ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px 18px; margin: 16px calc(var(--m) - 8px) 0; padding: 0; list-style: none; font-size: 15.5px; line-height: 1.35; }
+  .laid li { display: grid; grid-template-columns: 2em minmax(0, 1fr); color: var(--soft); }
+  .laid li i { font-style: normal; font-weight: 600; color: var(--ink); }
+  .laid li b { display: block; font-weight: 500; }
+  .laid li.all { grid-column: 1 / -1; }
 }
 @media (max-width: 640px) {
   .hero img { height: auto; min-height: 0; aspect-ratio: 3 / 4; }
