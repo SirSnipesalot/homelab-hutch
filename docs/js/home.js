@@ -3,7 +3,7 @@
   const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)], still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // the light above the entry of the section you are in
-  const links = $$('.top nav a[href^="#"]'), marks = links.map((a) => $(a.getAttribute('href')));
+  const links = $$('.top .tabs a'), marks = links.map((a) => $(a.getAttribute('href')));
   const here = () => { let k = -1; marks.forEach((m, i) => { if (m && m.getBoundingClientRect().top < innerHeight * 0.4) k = i; }); links.forEach((a, i) => a.toggleAttribute('aria-current', i === k)); };
   addEventListener('scroll', here, { passive: true }); addEventListener('resize', here); here();
 

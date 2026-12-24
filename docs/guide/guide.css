@@ -170,7 +170,7 @@ tr.sum td { font-weight: 700; border-bottom: 2px solid var(--ink); }
   .page { height: auto; }
   .split, .steps, .print { display: block; }
   .stage { height: 54vh; min-height: 300px; flex: none; }
-  .steps .mid, .print .mid { position: sticky; top: 80px; z-index: 5; background: #fff; border-bottom: 1px solid var(--line); }
+  .steps .mid, .print .mid { position: sticky; top: var(--bar); z-index: 5; background: #fff; border-bottom: 1px solid var(--line); }
   .steps .stage { height: 40vh; min-height: 250px; }
   .print .said { display: none; }
   .print .stage { height: 38vh; min-height: 240px; }
@@ -192,7 +192,7 @@ tr.sum td { font-weight: 700; border-bottom: 2px solid var(--ink); }
   .print.all .stage { height: 78vh; }
   #r-list { max-height: 42vh; overflow-y: auto; border-bottom: 1px solid var(--line); }
   .keys { gap: 7px; }
-  .keys button { min-width: 0; flex: 1; padding: 9px 8px; }
+  .keys button { min-width: 0; flex: 1 1 auto; padding: 9px 6px; white-space: nowrap; }
   .bar { padding: 4px 12px 10px; }
   .views { left: 10px; top: 10px; right: 10px; gap: 5px; }
   .views button, .zoom button { padding: 5px 9px; font-size: 13.5px; }

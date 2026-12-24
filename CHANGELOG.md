@@ -9,6 +9,8 @@
 - The NAS cover now lies on its bed the way it sits in the cabinet, in files 27 and 33.
 - The film of the build ends with the finished cabinet turning once all the way round.
 
+**Added on 24 December 2026:** new pictures and films. The website has a new bar at the top with bigger tabs, and the 3D preview and the 3D guide are always one click away. The router and the switch in the whole-cabinet files and in the 3D guide now have their port numbers and speeds on them. No print file has changed.
+
 ## 1.0, December 2026
 
 First release: the cabinet with a clear and a mesh door, for a desk, on wheels or on a wall. Print files, STEP and DXF files, the 3D guide and the PDF.

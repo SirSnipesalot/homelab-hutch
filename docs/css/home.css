@@ -1,6 +1,6 @@
 /* The front page. */
 html { scroll-behavior: smooth; }
-section { scroll-margin-top: 78px; }
+section { scroll-margin-top: calc(var(--bar) + 50px - clamp(56px, 7.6vw, 112px)); }
 .wrap { max-width: 1320px; margin-inline: auto; padding-inline: clamp(20px, 5vw, 72px); }
 h1 { margin: 0; font-size: clamp(46px, 8.6vw, 124px); line-height: .96; font-weight: 600; letter-spacing: -.045em; }
 h2 { margin: 0 0 .5em; font-size: clamp(31px, 4.1vw, 56px); line-height: 1.06; font-weight: 600; letter-spacing: -.03em; text-wrap: balance; }
@@ -9,16 +9,29 @@ p { margin: 0 0 1.1em; text-wrap: pretty; }
 main > section { padding-block: clamp(56px, 7.6vw, 112px); }
 .words { max-width: 600px; }
 .words.wide { max-width: 760px; }
-.lead { font-size: clamp(20px, 2.1vw, 28px); line-height: 1.38; letter-spacing: -.012em; max-width: 33em; margin: clamp(20px, 2.6vw, 36px) 0 0; }
+.lead { font-size: clamp(20px, 2.1vw, 28px); line-height: 1.38; letter-spacing: -.012em; max-width: 33em; margin: clamp(18px, 2vw, 30px) 0 0; }
 .acts { display: flex; flex-wrap: wrap; gap: 10px; margin: 30px 0 0; }
+/* the two ways into 3D: the cabinet stands on a yellow card and sticks out of it */
+.ways { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: clamp(50px, 4.2vw, 78px); }
+.ways a { position: relative; display: block; min-height: 238px; padding: 28px; border-radius: 8px; background: var(--yel); text-decoration: none; transition: background .15s; }
+.ways b { display: block; font-size: clamp(27px, 2.8vw, 37px); line-height: 1; font-weight: 650; letter-spacing: -.035em; white-space: nowrap; }
+.ways span { display: block; max-width: 37%; text-wrap: balance; margin-top: 12px; font-size: 17.5px; line-height: 1.34; font-weight: 500; }
+.ways img { position: absolute; right: 1.5%; bottom: 8px; width: 59.5%; height: auto; transition: transform .25s; }
+.ways svg { position: absolute; left: 28px; bottom: 26px; width: 48px; height: 48px; transition: transform .25s; }
+.ways a:hover { background: #f2c425; }
+.ways a:hover img { transform: translateY(-5px); }
+.ways a:hover svg { transform: translateX(7px); }
+.ways + .acts { margin-top: 18px; }
+.map + .acts { margin-top: 34px; }
+
 .fine { font-size: 15px; line-height: 1.5; color: var(--mute); max-width: 760px; }
 .acts + .fine { margin-top: 26px; }
 figure { margin: 0; }
 figcaption { font-size: 15px; line-height: 1.45; color: var(--mute); padding-top: 12px; }
 .full img { width: 100%; object-fit: cover; }
 
-main > .hero { padding-block: clamp(44px, 6vw, 92px) 0; }
-.hero .full { margin-top: clamp(36px, 5vw, 68px); }
+main > .hero { padding-block: clamp(34px, 3.6vw, 66px) 0; }
+.hero .full { margin-top: clamp(32px, 3.4vw, 52px); }
 .hero .full img { height: auto; aspect-ratio: 28 / 15; max-height: 82vh; object-position: 50% 52%; }
 .facts { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0 26px; margin-top: clamp(30px, 4vw, 56px); }
 .facts div { border-top: 2px solid var(--ink); padding: 13px 0 0; }
@@ -104,5 +117,9 @@ footer span { flex: 1; min-width: 260px; }
 
 @media (max-width: 1000px) { .facts { grid-template-columns: repeat(2, 1fr); gap: 26px; } .takes { grid-template-columns: repeat(2, 1fr); } .film-words { grid-template-columns: minmax(0, 1fr); justify-items: start; } }
 @media (max-width: 860px) { .pair, .pair.turn, .pair#yours, .map { grid-template-columns: minmax(0, 1fr); } .hero .full img { aspect-ratio: 4 / 3.4; } .three { grid-template-columns: minmax(0, 1fr); gap: 34px; } .three img { aspect-ratio: 4 / 3; } .words { max-width: none; } .map .dot { width: 27px; height: 27px; margin: -13.5px; line-height: 23px; font-size: 14px; } }
+@media (max-width: 1180px) { .ways a { min-height: 208px; padding: 22px; } .ways svg { left: 22px; bottom: 20px; width: 40px; height: 40px; } .ways span { font-size: 16px; } }
+@media (max-width: 900px) { .ways { grid-template-columns: minmax(0, 1fr); gap: clamp(24px, 5.2vw, 40px); margin-top: 44px; } .ways a { min-height: 156px; padding: 20px 18px; } .ways b { font-size: 27px; } .ways span { max-width: 38%; font-size: 15px; margin-top: 8px; } .ways svg { display: none; } .ways img { width: min(57%, 215px); right: 6px; bottom: 6px; } }
+@media (max-width: 380px) { .ways a { padding-inline: 15px; } .ways b { font-size: 24px; } .ways span { font-size: 14.5px; } }
+@media (max-width: 345px) { .ways b { font-size: 21px; } .ways span { font-size: 13.5px; } }
 @media (max-width: 520px) { .takes { grid-template-columns: minmax(0, 1fr); } .facts { gap: 22px 18px; } .facts dd { font-size: 17px; } .keys button { padding: 10px 12px; font-size: 15px; } .files td:nth-child(2), .files th:nth-child(2) { display: none; } }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .stack img { transition: none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .stack img, .ways img, .ways svg { transition: none; } }

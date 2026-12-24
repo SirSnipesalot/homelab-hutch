@@ -2,9 +2,12 @@
 
 A small server rack for a home network. It holds a 4-bay NAS, a router, a switch, the modem and a battery backup (UPS), and it hides the power bricks.
 
-![The black cabinet on a walnut sideboard, with the lights of the gear behind its clear door](docs/img/hero.jpg)
+![The black cabinet on a walnut table, with the lights of the gear behind its clear door](docs/img/hero.jpg)
 
-**[See it in 3D and build it step by step](https://sirsnipesalot.github.io/homelab-hutch/guide/)** | **[Will your gear fit?](https://sirsnipesalot.github.io/homelab-hutch/#fit)** | [Building guide as a PDF, 46 pages](docs/Homelab-Hutch-building-guide.pdf)
+<a href="https://sirsnipesalot.github.io/homelab-hutch/guide/#model"><img src="docs/img/card-preview.png" width="49%" alt="3D preview: turn the cabinet, open its door and take it apart"></a>
+<a href="https://sirsnipesalot.github.io/homelab-hutch/guide/#build"><img src="docs/img/card-guide.png" width="49%" alt="3D guide: build it in 48 steps, from the first cut to the closed door"></a>
+
+**[3D preview](https://sirsnipesalot.github.io/homelab-hutch/guide/#model)** | **[3D guide](https://sirsnipesalot.github.io/homelab-hutch/guide/#build)** | **[Will your gear fit?](https://sirsnipesalot.github.io/homelab-hutch/#fit)** | [Building guide as a PDF, 46 pages](docs/Homelab-Hutch-building-guide.pdf)
 
 > This picture and all the others are renders of the CAD files. If you build one, please show me.
 
@@ -51,7 +54,7 @@ The [fit tool](https://sirsnipesalot.github.io/homelab-hutch/#fit) knows more th
 
 ## Build it
 
-1. Look through the [3D guide](https://sirsnipesalot.github.io/homelab-hutch/guide/). It has 48 steps, and you can turn, play and tick off each one. It also works offline: unpack [`guide/homelab-hutch-3d-guide-offline.zip`](guide) and open the file in a browser.
+1. Look through the [3D guide](https://sirsnipesalot.github.io/homelab-hutch/guide/#build). It has 48 steps, and you can turn, play and tick off each one. It also works offline: unpack [`guide/homelab-hutch-3d-guide-offline.zip`](guide) and open the file in a browser.
 2. Order the parts from the [parts list](PARTS.md).
 3. Build the bare frame. It needs no printed part.
 4. Print files 22 and 01 and try them on the frame. The first one holds a cover plate that clicks into the frame, the second one is a side panel. If they fit, print the rest.
@@ -73,7 +76,7 @@ The [fit tool](https://sirsnipesalot.github.io/homelab-hutch/#fit) knows more th
 
 ## Desk, wheels or wall
 
-| ![On a sideboard](docs/img/desk.jpg) | ![On wheels under a desk](docs/img/wheels.jpg) | ![On the wall of a hall](docs/img/wall.jpg) |
+| ![On a table](docs/img/desk.jpg) | ![On wheels, half under a table](docs/img/wheels.jpg) | ![On a wall, above a sideboard](docs/img/wall.jpg) |
 |---|---|---|
 | Four printed feet with rubber pads | Four printed corner plates with swivel wheels, 49 cm tall with the handles | Four long screws through the back bars into wooden studs, at most 41 cm apart |
 
@@ -101,4 +104,4 @@ Homelab Hutch by SirSnipesalot is licensed under [CC BY-NC-SA 4.0](LICENSE). In 
 - **What you share** has to carry the same licence.
 - **You may not** make money with it. That covers selling the files, the prints, kits or finished cabinets, and using it in a business. For that you need a separate licence from me: [ask me here](https://github.com/SirSnipesalot/homelab-hutch/issues/new?template=4-licence.yml).
 
-The website uses the font IBM Plex Sans, which has [its own licence](docs/fonts/OFL.txt). Product and company names belong to their owners. This project has nothing to do with them.
+The website uses the font IBM Plex Sans, which has [its own licence](docs/fonts/OFL.txt). The router and the switch in the pictures are Ubiquiti's own 3D models, and the CAD files have plain stand-ins in their place. Product and company names belong to their owners. This project has nothing to do with them.
